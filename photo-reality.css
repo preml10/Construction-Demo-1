@@ -1,0 +1,13 @@
+/* Real architectural photography throughout the experience. */
+.hero-architecture { background: url('residential-hero.png') 70% center / cover no-repeat !important; }
+.hero-architecture .sun, .hero-architecture .hero-tower, .hero-architecture .hero-grid { display: none; }
+.hero-architecture::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(16,18,15,.18),transparent 55%); pointer-events: none; }
+.hero-caption { z-index: 1; color: #fff8eb; text-shadow: 0 1px 4px rgba(0,0,0,.55); }
+.project-a .project-image { background: url('project-arbor.png') center / cover no-repeat; }
+.project-b .project-image { background: url('project-meridian.png') center / cover no-repeat; }
+.project-c .project-image { background: url('project-earth.png') center / cover no-repeat; }
+.project-image .building-art { display: none; }
+.modal-art.arbor { background: url('project-arbor.png') center / cover no-repeat; }
+.modal-art.meridian { background: url('project-meridian.png') center / cover no-repeat; }
+.modal-art.earth { background: url('project-earth.png') center / cover no-repeat; }
+@media(max-width:700px) { .hero-architecture { background-position: 68% center !important; } }

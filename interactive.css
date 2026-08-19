@@ -1,0 +1,33 @@
+#skipLoad { border: 0; background: transparent; color: #c8d846; font: inherit; letter-spacing: inherit; cursor: pointer; margin-right: 12px; }
+
+/* One-building arrival sequence */
+.loader .scene { height: 64vh; }
+.loader .building { width: 230px; height: 390px; transform: rotateX(-3deg) rotateY(-18deg); }
+.loader .tower-one { left: 54px; width: 122px; height: 345px; background: linear-gradient(90deg,#e9e7d0,#b9c84b 64%,#75820f); animation: single-rise 1.9s cubic-bezier(.16,.9,.22,1) both; }
+.loader .tower-one:after { inset: 18px 16px; background: repeating-linear-gradient(0deg,rgba(16,18,15,.72) 0 4px,transparent 4px 25px), repeating-linear-gradient(90deg,rgba(16,18,15,.42) 0 3px,transparent 3px 28px); }
+.loader .tower-two, .loader .tower-three { display: none; }
+.loader .terrace { left: 38px; width: 153px; animation: single-rise 1.9s cubic-bezier(.16,.9,.22,1) both; }
+.loader .orb { right: 21%; top: 9%; animation-delay: .6s; }
+@keyframes single-rise { 0% { opacity: 0; transform: translateY(360px) scaleY(.2); } 60% { opacity: 1; transform: translateY(-8px) scaleY(1.02); } 100% { opacity: 1; transform: translateY(0) scaleY(1); } }
+
+.nav button, .availability, .project-filters button { border: 0; background: transparent; color: inherit; font: 10px 'DM Mono'; letter-spacing: .08em; cursor: pointer; }
+.nav button { color: #c8d846; }
+.availability { position: absolute; right: 7vw; bottom: 32px; border: 1px solid rgba(238,233,221,.25); padding: 12px 14px; text-align: left; }
+.availability b { display: block; color: #c8d846; font-weight: 400; margin-top: 6px; }
+.project-filters { display: flex; gap: 17px; flex-wrap: wrap; }
+.project-filters button { padding: 0 0 7px; border-bottom: 1px solid transparent; }
+.project-filters .active { border-color: #c8d846; color: #c8d846; }
+.project-open { border: 0; padding: 0; width: 100%; background: transparent; color: inherit; text-align: left; cursor: pointer; font: inherit; }
+.project-image>span { position: absolute; right: 15px; bottom: 15px; background: #c8d846; color: #10120f; padding: 10px; font: 10px 'DM Mono'; opacity: 0; transform: translateY(8px); transition: .25s; }
+.project-open:hover .project-image>span, .project-open:focus-visible .project-image>span { opacity: 1; transform: none; }
+.project-card.is-hidden { display: none; }
+.contact-link { background: transparent; border-left: 0; border-right: 0; border-top: 0; cursor: pointer; text-align: left; }
+.modal { position: fixed; z-index: 20; inset: 0; background: rgba(16,18,15,.84); display: grid; place-items: center; padding: 24px; }
+.modal[hidden] { display: none; }
+.modal-panel { width: min(900px,100%); max-height: 90vh; overflow: auto; background: #eee9dd; color: #10120f; position: relative; display: grid; grid-template-columns: 1fr 1fr; }
+.modal-close { position: absolute; z-index: 2; right: 13px; top: 8px; border: 0; background: transparent; font-size: 30px; cursor: pointer; }
+.modal-art { min-height: 470px; background: #b8a593; }.modal-art.arbor { background: #938b7c; }.modal-art.meridian { background: #b0bb79; }.modal-art.earth { background: #d7895c; }
+.modal-copy { padding: 70px 10% 45px; display: flex; flex-direction: column; align-items: flex-start; }.modal-copy .eyebrow,.form-panel .eyebrow { color: #cc6741; }.modal-copy h2,.form-panel h2 { font-size: clamp(42px,5vw,66px); line-height: .95; }.modal-copy>p:not(.eyebrow) { font-size: 14px; line-height: 1.7; margin: 28px 0; }
+.project-facts { display: flex; gap: 26px; font: 10px 'DM Mono'; margin-bottom: 35px; }.project-facts b { display: block; font-size: 18px; margin-bottom: 5px; }.form-submit { border: 0; background: #10120f; color: #eee9dd; padding: 15px 18px; font: 10px 'DM Mono'; letter-spacing: .08em; cursor: pointer; }
+.form-panel { display: block; width: min(560px,100%); padding: 65px 9% 48px; }.form-panel label { display: block; font: 10px 'DM Mono'; letter-spacing: .08em; margin-top: 24px; }.form-panel input,.form-panel select { display: block; width: 100%; background: transparent; border: 0; border-bottom: 1px solid #89847a; padding: 12px 0; color: #10120f; font: 15px Manrope; }.form-panel .form-submit { margin-top: 32px; }.form-note { font: 12px Manrope; color: #536109; }.hero-architecture { will-change: transform; }
+@media(max-width:700px) { .section-head { gap: 25px; flex-direction: column; }.availability { display: none; }.modal { padding: 13px; }.modal-panel { grid-template-columns: 1fr; }.modal-art { min-height: 230px; }.modal-copy { padding: 42px 9%; }.form-panel { padding: 55px 9%; } }
